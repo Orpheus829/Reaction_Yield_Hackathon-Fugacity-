@@ -1,5 +1,20 @@
-venv/
+# CatBoost auto-generated training logs (regenerated on every run)
+catboost_info/
+
+# Python
 __pycache__/
 *.pyc
-.catboost_info/
-*.tsv
+*.pyo
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
